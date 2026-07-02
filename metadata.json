@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Support",
+  "description": "An advanced helpdesk and ticket management portal with AI-assisted drafting, user administration, and key metrics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
